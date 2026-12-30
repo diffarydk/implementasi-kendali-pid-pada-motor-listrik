@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Build / IDE
+build_check/
+*.o
+*.exe
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store

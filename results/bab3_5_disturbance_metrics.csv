@@ -1,0 +1,3 @@
+file,label,side,setpoint_rpm,kp,ki,kd,band_pct,start_s,release_s,baseline_mean_rpm,baseline_std_rpm,baseline_dev_pct_sp,baseline_in_band,max_dev_rpm,max_dev_pct_sp,recovery_from_start_s,recovery_from_release_s
+disturbance.csv,disturbance,Kiri,55.0,2.0,0.8,0.0,5.0,23.8,29.2,55.48350000000001,7.656950935690977,0.8790909090909208,True,26.1,47.45454545454545,12.900000000000002,7.5000000000000036
+disturbance.csv,disturbance,Kanan,55.0,2.0,0.8,0.0,5.0,23.8,29.2,52.540000000000006,6.726366032264376,-4.472727272727262,True,29.55,53.72727272727273,12.900000000000002,7.5000000000000036
